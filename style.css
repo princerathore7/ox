@@ -1,0 +1,10 @@
+
+body { margin:0; overflow:hidden; font-family:system-ui,sans-serif; color:#fff; touch-action:none; user-select:none; }
+#info { position:fixed; left:10px; top:10px; background:#2a1030cc; padding:10px; border-radius:6px; white-space:pre-line; }
+#btns { position:fixed; right:10px; bottom:20px; display:grid; gap:8px; }
+button { padding:12px 16px; border:0; border-radius:24px; background:#ffb000; font-size:15px; }
+#stick { position:fixed; left:24px; bottom:24px; width:130px; height:130px; border-radius:50%; background:#2a1030cc; touch-action:none;
+}
+#stick i { position:absolute; left:40px; top:40px; width:50px; height:50px; border-radius:50%; background:#ffb000; }
+#menu { position:fixed; inset:10% 20%; overflow:auto; display:grid; gap:8px; align-content:start; }
+#menu[hidden] { display:none; }
